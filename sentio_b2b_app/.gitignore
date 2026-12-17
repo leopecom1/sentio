@@ -54,3 +54,6 @@ ios/fastlane/AuthKey_*.p8
 **/fastlane/report.xml
 **/fastlane/Preview.html
 **/fastlane/*.log
+
+# Caché local del compilador Kotlin (se crea al compilar)
+android/.kotlin/
